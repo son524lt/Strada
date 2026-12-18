@@ -1,0 +1,18 @@
+
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "strada",
+  "main": "server/index.js",
+  "compatibility_date": "2026-12-19",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "strada-db",
+      "database_id": "bf3146e9-9ac1-4a3b-b8e3-7f6257973f98"
+    }
+  ]
+}
